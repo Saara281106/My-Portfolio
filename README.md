@@ -1,2 +1,21 @@
-# My-Portfolio
-A personal developer portfolio built using HTML and CSS to showcase my skills, projects, education, and journey as an aspiring software developer. This project is also a hands-on practice of frontend development and responsive web design.
+# Personal Portfolio
+
+A personal developer portfolio showcasing my skills, projects, education, and journey as an aspiring software developer.
+
+## Built With
+- HTML5
+- CSS3
+
+## Features
+- Responsive design
+- About Me section
+- Skills and technologies
+- Featured projects
+- Education
+- Contact section
+
+## Purpose
+This project is being developed to strengthen my frontend development skills through hands-on practice with HTML and CSS.
+
+## Author
+Saara
