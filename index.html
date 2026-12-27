@@ -11,6 +11,12 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
       referrerpolicy="no-referrer"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&family=Finlandica+Headline:ital,wght@0,100..900;1,100..900&family=Fjalla+One&family=Inconsolata:wght@200..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+AU+VIC+Guides&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header>
@@ -33,21 +39,34 @@
     <main>
       <section id="home">
         <div class="description">
-          <div id="textttt">
-            <p>AVAILABLE FOR WORK</p>
-            <h1>Hi, I'm Saara</h1>
+          <div class="box1"><p>AVAILABLE FOR WORK</p></div>
+          <br />
+          <div class="box2">
+            <h1>Hi, I'm <span>Saara</span></h1>
+          </div>
+          <br />
+          <div class="box3">
             <p>
               Aspiring <b>Software Developer & Problem Solver .</b> I build
               responsive web experiences and explore technologies to turn ideas
               into practical digital solutions — one project at a time.
             </p>
-            <button>View my work</button> &nbsp; &nbsp;&nbsp;&nbsp;<button>
-              Get in touch
-            </button>
+            <br /><br />
           </div>
+          <div class="box4">
+            <button id="viewButton">
+              View my work <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            &nbsp; &nbsp;&nbsp;&nbsp;
+            <button id="contactButton">Get in touch</button>
+          </div>
+
+          <div class="box5"></div>
         </div>
         <div class="profilePic">
-          <div class="myPic"><button class="hireBut but picBut">Open to projects</button></div>
+          <div class="myPic">
+            <button class="hireBut but picBut">Open to projects</button>
+          </div>
         </div>
       </section>
       <section id="service"></section>
