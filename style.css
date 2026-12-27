@@ -53,8 +53,8 @@ a {
   height: 95vh;
   /* background-color: blue; */
   display: flex;
-  margin-left: 1rem;
-  margin-right: 1rem;
+  margin-left: 4rem;
+  margin-right: 4rem;
 }
 
 .description, .profilePic{
@@ -97,4 +97,13 @@ a {
 
 #textttt{
   border: 2px solid white;
+}
+
+.picBut{
+  width: 8rem;
+  height: 2.5rem;
+  position: relative;
+  border-radius: 1rem;
+  top: 95%;
+  right: 5%;
 }
