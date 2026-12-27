@@ -15,6 +15,10 @@ body {
 
 header {
   width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: black;
 }
 .container {
   display: flex;
@@ -28,6 +32,7 @@ header {
   margin: auto;
   padding: 0 5%;
   font-size: 1.2rem;
+  /* position: fixed; */
 }
 
 .name {
@@ -66,7 +71,8 @@ a {
   transition: color 0.3s ease;
 }
 .navbar a:hover {
-  color: orangered;
+  color: white;
+  text-decoration: underline;
 }
 
 /* ==============================
@@ -115,7 +121,6 @@ a {
   gap: 1rem;
 }
 
-
 /* ==============================
    HERO BUTTONS
 ================================ */
@@ -144,7 +149,6 @@ a {
   border-color: orangered;
   transition: 0.3s ease;
 }
-
 
 /* ==============================
    PROFILE PICTURE
@@ -178,13 +182,11 @@ a {
   left: -1rem;
 }
 
-
 /* ==============================
    TABLET RESPONSIVENESS
 ================================ */
 
 @media (max-width: 1024px) {
-
   .container {
     padding: 0 4%;
   }
@@ -211,13 +213,11 @@ a {
   }
 }
 
-
 /* ==============================
    MOBILE RESPONSIVENESS
 ================================ */
 
 @media (max-width: 768px) {
-
   /* Navbar */
 
   .container {
@@ -242,7 +242,6 @@ a {
     width: 5.5rem;
     height: 2.2rem;
   }
-
 
   /* Hero section */
 
@@ -275,7 +274,6 @@ a {
     gap: 1rem;
   }
 
-
   /* Profile picture */
 
   .profilePic {
@@ -285,16 +283,13 @@ a {
   .myPic {
     width: min(75vw, 330px);
   }
-
 }
-
 
 /* ==============================
    SMALL MOBILE SCREENS
 ================================ */
 
 @media (max-width: 480px) {
-
   .container {
     padding: 1rem 5%;
   }
@@ -336,9 +331,13 @@ a {
     width: min(80vw, 300px);
     border-radius: 1.5rem;
   }
-
 }
 
 /* ==============================
    SERVICE SECTION
 ================================ */
+
+#service{
+  height: 70vh;
+  background-color: rgb(12, 12, 12);
+}
