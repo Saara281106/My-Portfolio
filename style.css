@@ -166,7 +166,7 @@ a {
   aspect-ratio: 1 / 1;
 
   border-radius: 2rem;
-  background-image: url("./assets/images/myPic.jpg");
+  background-image: url("./assets/images/myPic.jpeg");
   background-size: cover;
   background-position: center;
   position: relative;
@@ -337,8 +337,8 @@ a {
    SERVICE SECTION
 ================================ */
 
-#skills{
-   min-height: calc(100vh - 150px);
+#skills {
+  min-height: calc(100vh - 150px);
   width: 100%;
   background-color: rgb(12, 12, 12);
   display: flex;
@@ -347,19 +347,20 @@ a {
   padding: 4rem 8%;
 }
 
-.mainS{
+.mainS {
   display: flex;
   margin-top: 2rem;
+  flex-wrap: wrap;
 }
-@media(max-width: 768px){
-  .mainS{
+@media (max-width: 768px) {
+  .mainS {
     flex-wrap: wrap;
   }
 }
-.headingS{
+.headingS {
   margin-left: 1.2rem;
 }
-.boxs{
+.boxs {
   flex: 1;
   min-width: 250px;
   border: 1px solid rgb(77, 76, 76);
@@ -370,7 +371,7 @@ a {
 }
 
 .boxs {
-  transition: border-color position top 0.3s ease;  
+  transition: border-color position top 0.3s ease;
 }
 .boxs:hover {
   border-color: orangered;
@@ -378,30 +379,73 @@ a {
   top: -0.8rem;
 }
 
-#headingS{
+#headingOfSkill {
   font-size: clamp(1.8rem, 3vw, 2.5rem);
 }
 
-.icon{
+.icon {
   font-size: 2rem;
   color: orangered;
 }
 
-.nameOfSkill{
+.nameOfSkill {
   font-size: 1rem;
   margin-top: 1rem;
 }
 
-.contentOfSkill{
+.contentOfSkill {
   font-size: 1rem;
   margin-top: 1.5rem;
 }
 
+#project {
+  min-height: calc(100vh - 75px);
+  background-color: black;
+  width: 100%;
+  padding: 4rem 8%;
+}
 
+.projectCard {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+.card {
+  background-color: rgb(21, 21, 21);
+  border: 1px solid rgb(47, 47, 47);
+  border-radius: 1rem;
+  min-height: 500px;
+}
 
+.card {
+  transition: position top 0.3s ease;
+}
+.card:hover {
+  /* border-color: orangered; */
+  position: relative;
+  top: -0.6rem;
+}
+.porjectImg {
+  height: 35%;
+  border-radius: 1rem;
+  background-size: cover;
+  background-position: center;
+}
 
+.project1 {
+  background-image: url("./assets/images/careerCompass.png");
+}
 
-footer{
+.project2 {
+  background-image: url("./assets/images/EduGuard.png");
+}
+
+.project3 {
+  background-image: url("./assets/images/portfolio\ project.webp");
+}
+footer {
   border-top: 1px solid rgb(37, 37, 37);
   height: 15vh;
   color: gray;
