@@ -396,3 +396,15 @@ a {
   font-size: 1rem;
   margin-top: 1.5rem;
 }
+
+
+
+
+
+footer{
+  border-top: 1px solid rgb(37, 37, 37);
+  height: 15vh;
+  color: gray;
+  padding-top: 2rem;
+  text-align: center;
+}
