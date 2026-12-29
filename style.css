@@ -334,7 +334,7 @@ a {
 }
 
 /* ==============================
-   SERVICE SECTION
+   SKILLS SECTION
 ================================ */
 
 #skills {
@@ -439,7 +439,9 @@ a {
   background-size: cover;
   background-position: center;
 }
-
+.descriptionOfProject, .box3, .contentOfSkill{
+  color: rgb(158, 158, 158);
+}
 .techUsed{
   display: flex;
   flex-wrap: wrap;
@@ -465,6 +467,101 @@ a {
 .project3 {
   background-image: url("./assets/images/portfolio\ project.webp");
 }
+
+/* ==============================
+   ABOUT SECTION
+================================ */
+
+#about{
+  background-color: rgb(12, 12, 12);
+  min-height: calc(100vh-60px);
+  width: 100%;
+  display: grid;
+  gap: 2.5rem;
+  padding: 4rem 8%;
+}
+
+@media (min-width: 768px) {
+  #about{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (max-width: 767px) {
+    #about {
+        grid-template-columns: 1fr;
+    }
+
+    .aboutContent {
+        grid-row: 1;
+    }
+
+    .aboutPicture {
+        grid-row: 2;
+    }
+}
+
+.aboutPicture{
+  min-height: 0;
+    height: 450px;
+    align-self: center;
+  /* border: 2px solid white; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+}
+
+.aboutContent{
+  min-height: 500px;
+  /* border: 2px solid white; */
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.aboutHeading{
+  display: flex;
+  flex-direction: column;
+}
+
+.aboutDescription{
+  color: rgb(158, 158, 158);
+  line-height: 1.7rem;
+}
+
+.aboutTools{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* TABLET */
+@media (min-width: 768px) and (max-width: 1023px) {
+    #about {
+        grid-template-columns: 0.8fr 1.2fr;
+        padding: 3rem 5%;
+        gap: 1.5rem;
+    }
+
+    .aboutPicture {
+        min-height: 400px;
+    }
+
+    .aboutContent {
+        min-height: auto;
+        gap: 1.5rem;
+    }
+
+    .aboutDescription {
+        font-size: 0.95rem;
+        line-height: 1.6rem;
+    }
+}
+/* ==============================
+   FOOTER SECTION
+================================ */
 footer {
   border-top: 1px solid rgb(37, 37, 37);
   height: 15vh;
