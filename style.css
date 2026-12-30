@@ -643,6 +643,12 @@ a {
 .contactLinks{
   font-size: 1.2rem;
 }
+
+.contactLinks:hover {
+  color: orangered;
+  transition: 0.3s ease;
+}
+
 /* ==============================
    FOOTER SECTION
 ================================ */
