@@ -770,7 +770,6 @@ footer {
   height: 15vh;
   color: gray;
   
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  text-align: center;
+  padding: 2rem;
 }
