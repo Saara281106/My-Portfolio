@@ -614,8 +614,8 @@ a {
   );
 
   filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#010101", endColorstr="#E95D3C", GradientType=1 );
-  margin-left: 3rem;
-  margin-right: 3rem;
+  /* margin-left: 3rem;
+  margin-right: 3rem; */
 
   display: grid;
   grid-template-columns: repeat(2, 1fr);
