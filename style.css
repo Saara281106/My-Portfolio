@@ -132,6 +132,12 @@ a {
   cursor: pointer;
 }
 
+.viewLink{
+  color: black;
+}
+.touchLink{
+  color: white;
+}
 #contactButton {
   width: 9rem;
   height: 3rem;
