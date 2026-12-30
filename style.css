@@ -582,6 +582,7 @@ a {
   }
 }
 
+
 .contactBox {
   width: 100%;
   min-height: 550px;
@@ -615,10 +616,6 @@ a {
   padding: 4rem;
 }
 
-/* .boxxxx{
-  border: 2px solid wheat;
-} */
-
 .contactContentBox{
   display: flex;
   flex-direction: column;
@@ -649,6 +646,122 @@ a {
   transition: 0.3s ease;
 }
 
+
+/* ==============================
+   CONTACT FORM
+================================ */
+
+.contactFormBox {
+  padding: 1rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.3rem;
+}
+
+/* Name and Email side by side */
+
+.formTop {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+/* Individual form fields */
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.formGroup label {
+  color: #bdbdbd;
+  font-size: 1rem;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  padding: 1rem;
+  background-color: #292929;
+  border: 1px solid #414141;
+  border-radius: 0.8rem;
+  color: white;
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  border-color: orangered;
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+  color: #777;
+}
+
+.formGroup textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+/* Submit button */
+
+.sendBtn {
+  width: 100%;
+  padding: 1.1rem;
+  border: none;
+  border-radius: 0.8rem;
+  background-color: orangered;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.sendBtn:hover {
+  background-color: #e0774a;
+}
+
+/* ==============================
+   RESPONSIVE CONTACT SECTION
+================================ */
+
+@media (max-width: 900px) {
+  .contactBox {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  #contact {
+    padding: 1rem;
+  }
+
+  .contactBox {
+    padding: 2rem 1.2rem;
+  }
+
+  .formTop {
+    grid-template-columns: 1fr;
+  }
+
+  .contactFormBox {
+    padding: 0;
+  }
+
+  .contactLinks {
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+}
 /* ==============================
    FOOTER SECTION
 ================================ */

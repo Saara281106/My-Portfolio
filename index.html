@@ -252,14 +252,68 @@ who I am</pre
             </div>
 
             <div class="linksOfContact">
-              <a href="mailto:saara.281106@gmail.com" class="contactLinks"> <i class="fa-solid fa-envelope contactIcon"></i> saara.281106@gmail.com</a>
-              <a href="https://linkedin.com/in/saara-s-269b91313" class="contactLinks"> <i class="fa-brands fa-linkedin contactIcon"></i> linkedin.com/in/saara-s-269b91313</a>
-              <a href="https://github.com/Saara281106" class="contactLinks"> <i class="fa-brands fa-square-github contactIcon"></i> github.com/Saara281106</a>
+              <a href="mailto:saara.281106@gmail.com" class="contactLinks">
+                <i class="fa-solid fa-envelope contactIcon"></i>
+                saara.281106@gmail.com</a
+              >
+              <a
+                href="https://linkedin.com/in/saara-s-269b91313"
+                class="contactLinks"
+              >
+                <i class="fa-brands fa-linkedin contactIcon"></i>
+                linkedin.com/in/saara-s-269b91313</a
+              >
+              <a href="https://github.com/Saara281106" class="contactLinks">
+                <i class="fa-brands fa-square-github contactIcon"></i>
+                github.com/Saara281106</a
+              >
             </div>
           </div>
           <div class="contactFormBox boxxxx">
-            <form action="">
-              
+            <form action="" class="formGrid">
+              <!-- Name and Email -->
+              <div class="formTop">
+                <div class="formGroup">
+                  <label for="name">Name *</label>
+                  <input
+                    type="text"
+                    id="name"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+
+                <div class="formGroup">
+                  <label for="email">Email *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Subject -->
+              <div class="formGroup">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="Project inquiry" />
+              </div>
+
+              <!-- Message -->
+              <div class="formGroup">
+                <label for="message">Message *</label>
+                <textarea
+                  id="message"
+                  placeholder="Tell me about your idea..."
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="sendBtn">
+                Send message <i class="fa-solid fa-arrow-right"></i>
+              </button>
             </form>
           </div>
         </div>
